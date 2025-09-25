@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="go_to_about">Go to About</string>
+    <string name="go_to_contact_us">Go to Contact us</string>
+    <string name="back_to_home">Back to Home</string>
+</resources>
